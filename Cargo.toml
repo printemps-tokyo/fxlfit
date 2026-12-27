@@ -34,7 +34,7 @@ zip = { version = "9", default-features = false, features = ["deflate-flate2-zli
 # A pull parser is used rather than a DOM: the checks only ever need element
 # names, attributes and text, and the reader must not choke on an EPUB that is
 # already malformed -- that is one of the things being reported.
-quick-xml = "0.42"
+quick-xml = "0.43"
 
 [dev-dependencies]
 # Scratch directories for the CLI integration tests.
